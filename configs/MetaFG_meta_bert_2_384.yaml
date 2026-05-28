@@ -1,0 +1,11 @@
+DATA:
+  IMG_SIZE: 384
+  ADD_META: True
+MODEL:
+  TYPE: MetaFG_meta_similarityloss
+  NAME: MetaFG_meta_similarityloss_2
+  EXTRA_TOKEN_NUM: 33
+  META_DIMS: [ 768, ]
+TRAIN:
+  LONG_CLIP: True
+  OPEN_SIMLOSS: True

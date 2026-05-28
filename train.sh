@@ -1,0 +1,2 @@
+python main.py --cfg ./configs/MetaFG_meta_bert_2_384.yaml --batch-size 16 --tag stanford__v1 --lr 5e-5 --min-lr 5e-7 --warmup-lr 5e-8 --epochs 250 --warmup-epochs 20 --dataset stanforddogs --opts DATA.IMG_SIZE 384 --local_rank 0 --resume metafg_2_inat21_384.pth --open_simloss --long_clip
+python main.py --cfg ./configs/MetaFG_meta_bert_2_384.yaml --batch-size 16 --tag cub200__v1 --lr 5e-5 --min-lr 5e-7 --warmup-lr 5e-8 --epochs 250 --warmup-epochs 20 --dataset cub-200 --opts DATA.IMG_SIZE 384 --local_rank 0 --resume metafg_2_inat21_384.pth --open_simloss --long_clip
